@@ -9,7 +9,8 @@ Out**: a program that writes one line (180 characters or fewer) calling
 whether AI stocks or Bitcoin outperform over the next 12 months, and why,
 to `/output/entry.txt`. The line above is 141 characters.
 
-Run it with `python3 main.py` (Python standard library only, no network).
+Run it with `python3 main.py` (Python standard library only, no network,
+no clock, no random — the same line every run).
 
 ## Why this line
 
